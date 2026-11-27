@@ -524,3 +524,25 @@ One last note: make sure to take lots of photos and videos, and encourage your g
 # Thanks
 
 - Thanks to [u/plfg6423](https://www.reddit.com/r/lanparty/comments/1vgjbsb/comment/p1xmxmu/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button) for reminding me about the issue of data caps
+
+# Appendix
+
+## File copy ETA table
+
+<figure markdown="1">
+<div class="table-scroll" markdown="1">
+
+| File size | 100 Mbps | 1 Gbps | 2.5 Gbps | 5 Gbps | 10 Gbps |
+|----------:|------------:|------------:|-----------:|-----------:|----------:|
+| 100 MB    | 8s          | &lt;1s      | &lt;1s     | &lt;1s     | &lt;1s    |
+| 1 GB      | 1m 25s      | 8s          | 3s         | 2s         | &lt;1s    |
+| 5 GB      | 7m 5s       | 42s         | 17s        | 8s         | 4s        |
+| 10 GB     | 14m 10s     | 1m 25s      | 34s        | 17s        | 8s        |
+| 50 GB     | 1h 10m 49s  | 7m 5s       | 2m 50s     | 1m 25s     | 42s       |
+| 100 GB    | 2h 21m 37s  | 14m 10s     | 5m 40s     | 2m 50s     | 1m 25s    |
+| 500 GB    | 11h 48m 6s  | 1h 10m 49s  | 28m 19s    | 14m 10s    | 7m 5s     |
+| 1 TB      | 23h 36m 12s | 2h 21m 37s  | 56m 39s    | 28m 19s    | 14m 10s   |
+
+</div>
+<figcaption class="meta">Rough estimate of how long network transfers will take, including the losses from protocol overhead. NB: This assumes fast NVMe SSDs. Slower disks might not be able to keep up.</figcaption>
+</figure>
